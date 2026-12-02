@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AgroAlerta</string>
+    <string name="channel_critical_name">Alertas críticas</string>
+    <string name="channel_critical_desc">Heladas, fugas y nivel crítico de agua</string>
+</resources>
